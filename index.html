@@ -1,6 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <style>
+    html,
+
+    swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
@@ -45,5 +70,33 @@
         </div>
       </div>
     </nav>
+    <nav class="nav-bar">
+      <div class="shadow">
+        <div class="container-width nav">
+        </div>
+      </div>
+      <div class="container-width" style="background-color: black;">1</div>
+    </nav>
+    <!-- hero secction -->
+     <section class="container-width hero ">
+      <swiper-container class="mySwiper" scrollbar-hide="true">
+    <swiper-slide>
+      <img src="https://zandokh.com/image/catalog/banner/2026/ZANDO/Jan/start%20from%2050/35-OFF_Main_ZANDO%20(2160x1066).jpg?fbclid=IwY2xjawPcKQdleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEeQ1eTMJ24hV6pbgO5Qsa9jb5bsS60fikvNalsnIhtfTD25SLwckmVsqZVRkM_aem_CeOCNrU8RK5XFTduB4XEGA" alt="">
+      <div class="hero-btn">
+        <button>Shop Men</button>
+        <button>Shop Women</button>
+      </div>
+    </swiper-slide>
+    <swiper-slide>
+      <img src="https://zandokh.com/image/catalog/banner/2026/ZANDO/Jan/start%20from%2050/50-OFF_Main_ZANDO%20(2160x1066).jpg?fbclid=IwY2xjawPdMTNleHRuA2FlbQIxMABicmlkETF1QVZQbE1YNnp4YmRKNjY4c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHoWQp4g--8MXaI2yavY3LXsjqVBNdhMhVVJxPyJWIO5ngt448CleXu-AfTK8_aem_8v8qwScrz1ohJfjKw3-HJw" alt="">
+      <div class="hero-btn">
+        <button>Shop Men</button>
+        <button>Shop Women</button>
+      </div>
+    </swiper-slide>
+  </swiper-container>
+     </section>
+      
+ <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
   </body>
 </html>
